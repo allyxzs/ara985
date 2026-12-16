@@ -1,0 +1,17 @@
+{
+  "titulo": "Consulta simulada do bairro Exemplo — onde investir primeiro?",
+  "propostas": [
+    {"id": "P1", "titulo": "Praça com sombra e bancos", "tema": "verde"},
+    {"id": "P2", "titulo": "Ciclovia até a estação", "tema": "mobilidade"}
+  ],
+  "bairros": [
+    {"nome": "Centro", "populacao": 800},
+    {"nome": "Colina", "populacao": 600}
+  ],
+  "votos": [
+    {"eleitor": "morador-001", "bairro": "Centro", "proposta": "P1"},
+    {"eleitor": "morador-002", "bairro": "Centro", "proposta": "P2"},
+    {"eleitor": "morador-003", "bairro": "Colina", "proposta": "P1"},
+    {"eleitor": "morador-004", "bairro": "Colina", "proposta": "P1"}
+  ]
+}
